@@ -112,6 +112,8 @@
   .toast.on { opacity: 1; transform: translate(-50%, 0); }
 
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .toast { transition: none; } }
+/* never scroll sideways on phones, whatever pokes out */
+html, body { overflow-x: clip; }
 </style>
 </head>
 <body>
